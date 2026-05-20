@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repaso JavaScript</title>
+    <link rel="stylesheet" href="estils.css">
+</head>
+
+<body>
+
+    <h1>Repaso JavaScript</h1>
+
+    <nav>
+        <a href="#variables">Variables y tipos</a>
+        <a href="#operadores">Operadores</a>
+        <a href="#condicionales">Condicionales</a>
+        <a href="#bucles">Bucles</a>
+        <a href="#arrays">Arrays</a>
+        <a href="#funciones">Funciones</a>
+        <a href="#dom">DOM</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#math">Math</a>
+        <a href="#strings">Strings</a>
+        <a href="#fechas">Fechas</a>
+        <a href="#formularios">Formularios</a>
+        <a href="#errores">Errores</a>
+    </nav>
+
+    <section id="variables">
+        <h2>Variables y tipos</h2>
+
+        <p><b>Explicación:</b> Las variables sirven para guardar información.</p>
+
+        <code>
+            let nombre = "Juan";
+        </code>
+
+        <p><b>Explicación del ejemplo:</b> Guarda el nombre Juan.</p>
+    </section>
+
+    <section id="operadores">
+        <h2>Operadores</h2>
+
+        <p><b>Explicación:</b> Los operadores sirven para hacer cálculos.</p>
+
+        <code>
+            let suma = 5 + 3;
+        </code>
+
+        <p><b>Explicación del ejemplo:</b> Suma dos números.</p>
+    </section>
+
+    <section id="condicionales">
+        <h2>Condicionales</h2>
+
+        <p><b>Explicación:</b> Sirven para tomar decisiones.</p>
+
+        <code>
+            if(edad >= 18){
+            console.log("Mayor");
+            }
+        </code>
+
+        <p><b>Explicación del ejemplo:</b> Comprueba si la persona tiene 18 años.</p>
+    </section>
+
+    <section id="bucles">
+        <h2>Bucles</h2>
+
+        <p><b>Explicación:</b> Repiten código.</p>
+
+        <code>
+            for(let i=1; i<=5; i++){
+            console.log(i);
+            }
+        </code>
+
+        <p><b>Explicación del ejemplo:</b> Muestra números del 1 al 5.</p>
+    </section>
+
+    <section id="arrays">
+        <h2>Arrays</h2>
+
+        <p><b>Explicación:</b> Guardan varios datos en una variable.</p>
+
+        <code>
+            let colores = ["rojo","azul"];
+        </code>
+
+        <p><b>Explicación del ejemplo:</b> Guarda colores.</p>
+    </section>
+
+    <section id="funciones">
+        <h2>Funciones</h2>
+
+        <p><b>Explicación:</b> Las funciones reutilizan código.</p>
+
+        <code>
+            function saludar(){
+            alert("Hola");
+            }
+        </code>
+
+        <button onclick="saludar()">Probar función</button>
+
+        <p><b>Explicación del ejemplo:</b> El botón muestra Hola.</p>
+    </section>
+
+    <section id="dom">
+        <h2>DOM</h2>
+
+        <p><b>Explicación:</b> El DOM permite cambiar el HTML.</p>
+
+        <code>
+            document.getElementById("texto").innerHTML = "Nuevo texto";
+        </code>
+
+        <p id="texto">Texto original</p>
+
+        <button onclick="cambiarTexto()">Cambiar texto</button>
+
+        <p><b>Explicación del ejemplo:</b> Cambia el texto del párrafo.</p>
+    </section>
+
+    <section id="eventos">
+        <h2>Eventos</h2>
+
+        <p><b>Explicación:</b> Detectan acciones del usuario.</p>
+
+        <code>
+            boton.addEventListener("click", funcion);
+        </code>
+
+        <button id="boton">Haz click</button>
+
+        <p id="mensaje"></p>
+
+        <p><b>Explicación del ejemplo:</b> Muestra un mensaje al hacer click.</p>
+    </section>
+
+    <section id="math">
+        <h2>Math</h2>
+
+        <p><b>Explicación:</b> Math sirve para operaciones matemáticas.</p>
+
+        <code>
+            Math.random();
+        </code>
+
+        <button onclick="numeroRandom()">Número aleatorio</button>
+
+        <p id="random"></p>
+
+        <p><b>Explicación del ejemplo:</b> Genera un número aleatorio.</p>
+    </section>
+
+    <section id="strings">
+        <h2>Strings</h2>
+
+        <p><b>Explicación:</b> Los strings son textos.</p>
+
+        <code>
+            let texto = "Hola";
+        </code>
+    </section>
+
+    <section id="fechas">
+        <h2>Fechas</h2>
+
+        <p><b>Explicación:</b> JavaScript puede mostrar fechas.</p>
+
+        <code>
+            new Date();
+        </code>
+
+        <p><b>Explicación del ejemplo:</b> Muestra la fecha.</p>
+    </section>
+
+    <section id="formularios">
+        <h2>Formularios</h2>
+
+        <p><b>Explicación:</b> Los formularios permiten escribir datos.</p>
+
+        <input type="text" id="nombre" placeholder="Escribe tu nombre">
+        <button onclick="mostrarNombre()">Enviar</button>
+
+        <p id="resultado"></p>
+
+        <p><b>Explicación del ejemplo:</b> Muestra el nombre escrito.</p>
+    </section>
+
+    <section id="errores">
+        <h2>Errores típicos</h2>
+
+        <p><b>Explicación:</b> Algunos errores son escribir mal las variables.</p>
+
+        <code>
+            console.log(nombre);
+        </code>
+
+        <p><b>Explicación del ejemplo:</b> Si la variable no existe dará error.</p>
+    </section>
+
+    <script src="final.js"></script>
+
+</body>
+
+</html>
